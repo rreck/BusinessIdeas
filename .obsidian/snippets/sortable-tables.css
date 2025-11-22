@@ -1,0 +1,32 @@
+/* Sortable Tables CSS */
+/* Makes table headers look clickable */
+
+table th {
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+    padding-right: 20px !important;
+}
+
+table th:hover {
+    background-color: var(--background-modifier-hover);
+}
+
+/* Sort indicators */
+table th::after {
+    content: ' ⇅';
+    position: absolute;
+    right: 5px;
+    opacity: 0.3;
+    font-size: 0.8em;
+}
+
+table th.sort-asc::after {
+    content: ' ▲';
+    opacity: 1;
+}
+
+table th.sort-desc::after {
+    content: ' ▼';
+    opacity: 1;
+}

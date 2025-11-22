@@ -1,0 +1,235 @@
+{
+  "main": {
+    "id": "78fde49e4987fe81",
+    "type": "split",
+    "children": [
+      {
+        "id": "e94c9a02026a4278",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "93dee0e8ad6c799c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CRITERIA.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "CRITERIA"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b2c66bb8d15b3b7d",
+    "type": "split",
+    "children": [
+      {
+        "id": "87110229d31a58ac",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ce6450b6881f96bb",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b44483e9311b4beb",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "59080e15f9f546b1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6774dd9cf2ec4edb",
+    "type": "split",
+    "children": [
+      {
+        "id": "23dfd933ebff02bd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2d1b1ca527bdf4b9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "OVERVIEW_REPORT.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for OVERVIEW_REPORT"
+            }
+          },
+          {
+            "id": "4183867eaca37104",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "OVERVIEW_REPORT.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from OVERVIEW_REPORT"
+            }
+          },
+          {
+            "id": "fcb5159f519ebd47",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7d4281ec3b3e03b7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "337e7ee5b2586912",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "OVERVIEW_REPORT.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of OVERVIEW_REPORT"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "93dee0e8ad6c799c",
+  "lastOpenFiles": [
+    "CHANGELOG.md",
+    "CHANGELOG.md.tmp.1422411.1763845658674",
+    "__pycache__/next_idea.cpython-312.pyc",
+    "__pycache__",
+    "README_CURATION.md.tmp.1422411.1763845624945",
+    "next_idea.py.tmp.1422411.1763845587088",
+    "next_idea.py.tmp.1422411.1763845550083",
+    "next_idea.py.tmp.1422411.1763845549856",
+    "README_CURATION.md",
+    "README_CURATION.md.tmp.1422411.1763844793665",
+    "next_idea.py.tmp.1422411.1763844744554",
+    "export_to_json.py.tmp.1422411.1763844696880",
+    "store/Analytics/079-thoughtspot_lite_nl_analytics.md",
+    "store/Transcription/077-rev_com_clone_consumer_transcription.md",
+    "store/Legal/059-legal_deposition_transcription.md",
+    "store/Document Processing/005-academic_paper_formatting_service.md",
+    "store/Document Processing/004-legal_document_automation_suite.md",
+    "store/Document Processing/003-multi_format_publishing_platform.md",
+    "store/Document Processing/002-automated_technical_documentation_generator.md",
+    "store/Document Processing/002-automated_technical_documentation_genera.md",
+    "store/Document Processing/001-document_conversion_saas_pandoc_based.md",
+    "store/Data-Analytics/057-sales_team_data_assistant.md",
+    "store/Data-Analytics/056-natural_language_bi_for_non_technical.md",
+    "store/Data-Analytics/055-edge_computing_management_system.md",
+    "store/Data-Analytics/054-multi_cloud_orchestration_platform.md",
+    "store/Data-Analytics/053-kubernetes_cluster_optimization.md",
+    "store/Data-Analytics/052-microservices_health_dashboard.md",
+    "store/Data-Analytics/051-api_gateway_intelligence_platform.md",
+    "store/Data-Analytics/050-database_performance_monitoring_suite.md",
+    "store/Data-Analytics/049-cloud_cost_management_optimization.md",
+    "store/Data-Analytics/048-devops_automation_ci_cd_enhancement.md",
+    "store/Data-Analytics/047-cybersecurity_threat_intelligence_platform.md",
+    "store/Data-Analytics/047-cybersecurity_threat_intelligence_platfo.md",
+    "store/Data-Analytics/046-telecommunications_network_monitoring.md",
+    "store/Data-Analytics/045-logistics_route_optimization_service.md",
+    "store/Data-Analytics/044-manufacturing_quality_control_network.md",
+    "assets/visualizations/criteria_weights_variance.png",
+    "assets/spider_charts/086-plaid_for_internal_data.png",
+    "assets/spider_charts/085-descript_competitor_video_editing.png",
+    "assets/spider_charts/084-pagerduty_lite_on_call_management.png",
+    "assets/spider_charts/083-retool_for_data_teams.png",
+    "assets/spider_charts/082-zoom_transcription_add_on.png",
+    "assets/spider_charts/081-datadog_for_mid_market.png",
+    "assets/spider_charts/080-nuance_dragon_medical_competitor.png",
+    "assets/spider_charts/079-thoughtspot_lite_nl_analytics.png",
+    "assets/spider_charts/078-stripe_radar_competitor.png"
+  ]
+}
